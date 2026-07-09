@@ -30,7 +30,7 @@ A Tableau dashboard that analyzes Netflix movies and TV shows across key attribu
 •	Description  
 
 <br>**Tools & technologies used**<br>
-<br>•	Tableau (dashboard creation)  
+<br>•	Tableau public (dashboard creation)  
 •	GitHub (project hosting)  
 
 <br>**Dashboard**<br>
